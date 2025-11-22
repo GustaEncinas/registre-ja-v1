@@ -44,17 +44,5 @@ services:
     depends_on:
       - backend
 
-  # 4. (Opcional) PgAdmin - Interface visual para o banco
-  pgadmin:
-    image: dpage/pgadmin4
-    container_name: registreja_pgadmin
-    environment:
-      PGADMIN_DEFAULT_EMAIL: admin@admin.com
-      PGADMIN_DEFAULT_PASSWORD: admin
-    ports:
-      - "5050:80"
-    depends_on:
-      - db
-
 volumes:
   postgres_data:

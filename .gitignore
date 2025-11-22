@@ -1,0 +1,29 @@
+# --- Configurações Gerais ---
+.DS_Store
+.vscode/
+.idea/
+
+# --- Variáveis de Ambiente (CRÍTICO) ---
+.env
+# Aceitamos o .env.example
+!.env.example
+
+# --- Python / Backend ---
+__pycache__/
+*.py[cod]
+*$py.class
+backend/venv/
+backend/.pytest_cache/
+backend/alembic.ini # Opcional: Se tiver senhas hardcoded (não é seu caso, mas bom saber)
+
+# --- Node / Frontend ---
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# --- Docker ---
+# Ignorar arquivos temporários ou logs se existirem

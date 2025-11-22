@@ -22,7 +22,6 @@ if config.config_file_name is not None:
 target_metadata = Base.metadata
 
 def run_migrations_offline() -> None:
-    """Rodar migrações no modo 'offline'."""
     context.configure(
         url=DATABASE_URL, # <--- Uso direto da variável
         target_metadata=target_metadata,
@@ -42,8 +41,6 @@ def do_run_migrations(connection: Connection) -> None:
 
 
 async def run_async_migrations() -> None:
-    """Cria a Engine Async e executa as migrações."""
-
     connectable = create_async_engine(
         DATABASE_URL,
         poolclass=pool.NullPool,
